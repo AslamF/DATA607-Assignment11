@@ -1,0 +1,9 @@
+---
+title: "Assignment#11"
+format: html
+editor: visual
+---
+
+## Approach 
+
+Compute pairwise similarity between users using existing ratings. Use user-user collaborative filtering. I need to compile the data and do similarity tests. This is a personalized recommendation system so its heavily dependent on user data and input.
